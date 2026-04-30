@@ -131,3 +131,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - [googletrans](https://github.com/ssut/py-googletrans) for providing the translation API wrapper
 - Apple's XLIFF specification for localization
+
+---
+
+## Quick file sharing
+
+Learn how to quickly share files locally and remotely: [droplnk.app](https://droplnk.app) · [droplnk.app/s/](https://droplnk.app/s/)
